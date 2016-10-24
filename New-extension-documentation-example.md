@@ -9,8 +9,8 @@ if you technology has released several versions it is important to describe whic
 
 This extension provides the following support:
 
-    Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
-    Quality and Sizing: a green tick indicates that CAST can measure size and that a minimum set of Quality Rules exist
+   *  Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+*     Quality and Sizing: a green tick indicates that CAST can measure size and that a minimum set of Quality Rules exist
 
 
 
